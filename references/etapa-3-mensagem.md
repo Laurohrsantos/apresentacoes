@@ -45,6 +45,6 @@ Quando as decisões forem suficientes, apresente uma ficha curta:
 - **Conexão:** frase de passagem para o próximo, quando existir.
 - **Pendente:** fonte, informação ou decisão essencial que ainda falta, somente se houver.
 
-Não faça outra rodada para aprovar a ficha. Se houver outros slides no escopo, mostre a ficha pronta e faça somente a próxima pergunta necessária sobre o slide seguinte; não o desenvolva inteiro sem as respostas. Ao terminar todos, reúna as fichas em ordem.
+Antes de apresentar a ficha, leia [humanizer.md](humanizer.md) e reescreva só o texto da tela, da fala e da conexão. Não faça outra rodada para aprovar a ficha. Se houver outros slides no escopo, mostre a ficha pronta e faça somente a próxima pergunta necessária sobre o slide seguinte; não o desenvolva inteiro sem as respostas. Ao terminar todos, reúna as fichas em ordem.
 
 Antes de encerrar, confira se títulos, conteúdo e mensagem combinam; se há apoios sem função, repetição entre slides ou saltos de raciocínio; e se o fechamento cumpre o objetivo. Não altere silenciosamente o roteiro para resolver esses problemas: explicite a mudança proposta e preserve escolhas já feitas.

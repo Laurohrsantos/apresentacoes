@@ -13,6 +13,7 @@ Use para pedidos de melhoria ou revisão. Reconheça intenção em linguagem com
 | “Tem muita coisa/texto” | Simplificar | Menos obstáculos, sem perder raciocínio ou fatos essenciais. |
 | “Capricha”, “refina”, “termina o acabamento” | Refinar | Consistência, alinhamento e estados finalizados. |
 | “Não entendi”, “mais direto” | Clarificar | Mensagem e controles compreensíveis para aquele público. |
+| “Humaniza”, “mais natural”, “parece texto gerado” | Humanizar | Texto de tela e fala soam ditos na sala. Siga [humanizer.md](humanizer.md). |
 | “Melhora fontes”, “hierarquia” | Compor tipografia | Papéis claros e fonte bem aplicada ao conteúdo real. |
 | “Melhora cores” | Dirigir cor | Paleta com função, contraste e continuidade. |
 | “Arruma layout”, “espaços” | Compor espaço | Ordem de leitura, agrupamento e ritmo adequados. |

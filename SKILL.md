@@ -5,10 +5,10 @@ description: >
   até o index.html: público, roteiro, mensagem, visual, composição e direção
   cinematográfica. Use ao pedir apresentação, deck, slides, pitch, keynote,
   slide deck, política para reunião, ou para criticar, simplificar, ousar,
-  acalmar, refinar ou adaptar um deck existente. Também em pedidos como
-  faça uns slides, monta a apresentação, apresentação cinematográfica
-  e /apresentacoes. Não use para site, landing page, documento, relatório
-  ou dashboard.
+  acalmar, refinar, humanizar ou adaptar um deck existente. Também em pedidos como
+  faça uns slides, monta a apresentação, apresentação cinematográfica,
+  texto mais natural, menos cara de IA e /apresentacoes. Não use para site,
+  landing page, documento, relatório ou dashboard.
 compatibility: Grava a apresentação numa pasta projetos no diretório de trabalho. Precisa criar arquivos e abrir HTML. Imagem gerada é opcional.
 ---
 
@@ -34,6 +34,8 @@ Uma pasta por apresentação: `projetos/<slug>/` no diretório de trabalho, salv
 | 6 | `references/etapa-6-direcao.md` | `creative-brief.md`, `storyboard.md`, `component-research.md`, `index.html` e os assets |
 
 Grave a entrega assim que a etapa fechar, antes da primeira pergunta da seguinte. Mostre a ficha no chat e no arquivo. Diga qual etapa abre e faça só a primeira pergunta dela.
+
+Antes de gravar o texto da etapa 3 e o texto visível da etapa 6, leia `references/humanizer.md` e aplique essa passagem.
 
 ## O que não repetir
 
@@ -61,7 +63,7 @@ Não invente número, citação, caso, mapa, anatomia ou evidência. Imagem gera
 
 ## Pedido que não é deck novo
 
-Criticar, simplificar, ousar, acalmar, refinar, adaptar ou otimizar um deck que já existe: siga `references/operacoes-de-aprimoramento.md` no alvo indicado. Não reinicie as entrevistas. Recupere os arquivos da pasta do projeto e pergunte só o que muda.
+Criticar, simplificar, ousar, acalmar, refinar, adaptar ou otimizar um deck que já existe: siga `references/operacoes-de-aprimoramento.md` no alvo indicado. Para humanizar ou deixar o texto mais natural, siga `references/humanizer.md`. Não reinicie as entrevistas. Recupere os arquivos da pasta do projeto e pergunte só o que muda.
 
 ## Fim
 

@@ -127,7 +127,7 @@ Para cada apresentação nova ou reformulação da direção criativa, leia [pes
 
 Leia [entrega-html.md](entrega-html.md) antes de implementar e verificar.
 
-Entregue `index.html` e os estilos, scripts e assets necessários para executar no ambiente combinado. Pode usar design systems, componentes e frameworks; adapte-os à identidade definida, sem deixar o tema padrão determinar a apresentação. Aproveite a estrutura existente quando adequado. Salve briefing e storyboard junto da entrega e separe texto visível de notas.
+Entregue `index.html` e os estilos, scripts e assets necessários para executar no ambiente combinado. Pode usar design systems, componentes e frameworks; adapte-os à identidade definida, sem deixar o tema padrão determinar a apresentação. Aproveite a estrutura existente quando adequado. Salve briefing e storyboard junto da entrega e separe texto visível de notas. Antes de gravar o texto visível e as notas, leia [humanizer.md](humanizer.md). Não reescreva frase que a pessoa já tenha escolhido palavra por palavra.
 
 Revise o deck pela ordem: conteúdo correto e funcionamento; mensagem e arco; foco e carga cognitiva; imagens, cores e fontes; variedade com continuidade; leitura, movimento e acabamento. Faça uma inspeção agrupada nos tamanhos e estados pertinentes, corrija os achados em lote e confirme em uma segunda rodada. Depois, encerre o polimento estético; falhas funcionais restantes exigem correção e verificação focadas. Registre evidências e limitações, sem confundir um check técnico limpo com qualidade de direção.
 
